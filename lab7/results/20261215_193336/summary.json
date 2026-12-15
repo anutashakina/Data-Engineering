@@ -1,0 +1,23 @@
+{
+  "table": "gold.answers_20261215_193336",
+  "group": "decision-20261215_193336",
+  "model": "regex-v1",
+  "delay_sec": 1.2,
+  "sent": 150,
+  "initial_offsets": {
+    "vacancies": 0,
+    "answers": 0
+  },
+  "stopped_offset": 75,
+  "resumed_offset": 75,
+  "resumed_vacancy_id": 106313274,
+  "rows": 150,
+  "duplicates": 0,
+  "missing": 0,
+  "extra": 0,
+  "pause_sec": 120.09,
+  "total_sec": 307.27,
+  "final_lag": 0,
+  "active_per_min": 48.08,
+  "including_pause_per_min": 29.29
+}

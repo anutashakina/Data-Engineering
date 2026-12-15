@@ -1,0 +1,9 @@
+2026-12-15T16:35:20.927+00:00 decision-20261215_193336
+
+GROUP                    TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                  HOST            CLIENT-ID
+decision-20261215_193336 vacancies       0          75              150             75              rdkafka-d705a12d-9553-48b3-bb9a-d82f2c45125a /172.20.0.1     rdkafka2026-12-15T16:38:55.315+00:00 decision-20261215_193336
+
+Consumer group 'decision-20261215_193336' has no active members.
+
+GROUP                    TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-20261215_193336 vacancies       0          150             150             0               -               -               -
